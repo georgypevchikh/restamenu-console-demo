@@ -21,7 +21,7 @@
 
 ## Why this demo exists
 
-Restamenu (own product, February 2026 – present) is an inventory and purchasing product for restaurant teams. The main mobile application is private: after discovery with 3 restaurants in Vilnius, a test build was piloted by one bar team to count bar stock. This repository turns its most important engineering properties into public, inspectable proof.
+Restamenu (own product, February – November 2026) is an inventory and purchasing product for restaurant teams. The main mobile application is private: after discovery with 3 restaurants in Vilnius, a test build was piloted by one bar team to count bar stock. This repository turns its most important engineering properties into public, inspectable proof.
 
 This is not a static portfolio mockup. It is a deployed application with two live tenants, role-based users, database-enforced isolation, real Postgres migrations, integration tests, and an event-driven Telegram automation (live in July 2026; the n8n delivery host is currently offline).
 
